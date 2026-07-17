@@ -1,8 +1,8 @@
-# 🏠 HomeServe
+# HomeServe
 
 HomeServe is a Flutter and Firebase-based mobile application that connects customers with trusted home service providers. The platform allows users to easily book household services such as plumbing, electrical repairs, cleaning, painting, and maintenance.
 
-## 🚀 Features
+## Features
 
 * User Registration and Login
 * Customer and Service Provider Roles
@@ -14,7 +14,7 @@ HomeServe is a Flutter and Firebase-based mobile application that connects custo
 * Cloud Firestore Database
 * Responsive and User-Friendly Interface
 
-## 🛠 Technologies Used
+## Technologies Used
 
 * Flutter
 * Dart
@@ -22,7 +22,7 @@ HomeServe is a Flutter and Firebase-based mobile application that connects custo
 * Cloud Firestore
 * Firebase Storage
 
-## 📱 How It Works
+## How It Works
 
 1. Users create an account or log in.
 2. Customers browse available services.
@@ -30,12 +30,12 @@ HomeServe is a Flutter and Firebase-based mobile application that connects custo
 4. Service providers manage and respond to bookings.
 5. Users can track and manage their bookings through the app.
 
-## 🎯 Project Objective
+## Project Objective
 
 The objective of HomeServe is to simplify the process of finding reliable home service professionals and provide an efficient platform for managing service requests and bookings.
 
-## 👩‍💻 Developer
+## Developer
 
-**Amna**
+**Ayesha**
 BS Computer Science (BSCS) Student
 National University of Modern Languages (NUML), Islamabad
